@@ -69,6 +69,48 @@
         "\ue09a\ue09b\ue09c\ue09d\ue09e",
         "\ue09f\ue100\ue101\u0000\u0000"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/guilty_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue102"
+      ],
+      "keys": [
+        [
+          "guilty"
+        ]
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/innocent_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue103"
+      ],
+      "keys": [
+        [
+          "innocent"
+        ]
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/vote_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue104"
+      ],
+      "keys": [
+        [
+          "vote"
+        ]
+      ]
     }
   ]
 }
