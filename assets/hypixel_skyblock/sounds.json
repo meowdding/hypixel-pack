@@ -1,4 +1,53 @@
 {
+  "instruments.rock.note_7": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_7"
+      }
+    ]
+  },
+  "instruments.rock.note_3": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_3"
+      }
+    ]
+  },
+  "instruments.rock.note_5": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_5"
+      }
+    ]
+  },
+  "instruments.rock.note_2": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_2"
+      }
+    ]
+  },
+  "instruments.rock.note_1": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_1"
+      }
+    ]
+  },
+  "instruments.rock.note_4": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_4"
+      }
+    ]
+  },
+  "instruments.rock.note_6": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:instruments/rock/note_6"
+      }
+    ]
+  },
   "music.safari_rainbug": {
     "sounds": [
       {
@@ -10,6 +59,20 @@
     "sounds": [
       {
         "name": "hypixel_skyblock:music/moonglade_marsh"
+      }
+    ]
+  },
+  "music.diamond_reserve": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:music/diamond_reserve"
+      }
+    ]
+  },
+  "music.slimehill": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:music/slimehill"
       }
     ]
   },
@@ -27,10 +90,31 @@
       }
     ]
   },
+  "music.lapis_quarry": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:music/lapis_quarry"
+      }
+    ]
+  },
+  "music.redstone_caverns": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:music/redstone_caverns"
+      }
+    ]
+  },
   "music.hub": {
     "sounds": [
       {
         "name": "hypixel_skyblock:music/hub"
+      }
+    ]
+  },
+  "music.golemforge": {
+    "sounds": [
+      {
+        "name": "hypixel_skyblock:music/golemforge"
       }
     ]
   },
