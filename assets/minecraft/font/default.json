@@ -11,7 +11,7 @@
         "\ue010\ue011\ue012\ue013\ue014\ue015\ue016\ue017",
         "\ue018\ue019\ue01a\ue01b\ue01c\ue01d\ue01e\ue01f",
         "\ue020\ue021\ue022\ue023\ue024\ue025\ue026\ue027",
-        "\ue028\ue029\ue02a\ue02b\ue02c\ue02d\ue02e\u0000"
+        "\ue028\ue029\ue02a\ue02b\ue02c\ue02d\ue02e\ue02f"
       ]
     },
     {
@@ -68,6 +68,48 @@
         "\ue095\ue096\ue097\ue098\ue099",
         "\ue09a\ue09b\ue09c\ue09d\ue09e",
         "\ue09f\ue100\ue101\u0000\u0000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/guilty_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue102"
+      ],
+      "keys": [
+        [
+          "guilty"
+        ]
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/innocent_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue103"
+      ],
+      "keys": [
+        [
+          "innocent"
+        ]
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "hypixel_skyblock:gui/emblems/vote_emblem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue104"
+      ],
+      "keys": [
+        [
+          "vote"
+        ]
       ]
     }
   ]
